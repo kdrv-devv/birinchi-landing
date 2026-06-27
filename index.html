@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopEx LC - O'quv markazi</title>
+    <meta
+      name="description"
+      content="TopEx LC o'quv markazi: ingliz tili, matematika, IT va imtihonlarga tayyorgarlik kurslari."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#17213D",
+              board: "#0F4C3A",
+              mint: "#DDF7E7",
+              saffron: "#F5B841",
+              coral: "#E4574F",
+              paper: "#FAF8F1",
+            },
+            fontFamily: {
+              display: ["Georgia", "Times New Roman", "serif"],
+              body: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              lift: "0 24px 70px rgba(23, 33, 61, 0.16)",
+              chalk: "0 18px 0 rgba(15, 76, 58, 0.16)",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body class="bg-paper text-ink antialiased">
+    <div class="min-h-screen overflow-hidden">
+      <header class="fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-paper/90 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+          <a href="#" class="flex items-center gap-3" aria-label="TopEx LC bosh sahifa">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-ink text-sm font-black text-white">TX</span>
+            <span>
+              <span class="block text-base font-black leading-none">TopEx LC</span>
+              <span class="block text-xs font-semibold text-ink/60">O'quv markazi</span>
+            </span>
+          </a>
+
+          <div class="hidden items-center gap-8 text-sm font-bold text-ink/70 md:flex">
+            <a class="transition hover:text-board" href="#kurslar">Kurslar</a>
+            <a class="transition hover:text-board" href="#natijalar">Natijalar</a>
+            <a class="transition hover:text-board" href="#jarayon">Jarayon</a>
+            <a class="transition hover:text-board" href="#aloqa">Aloqa</a>
+          </div>
+
+          <a
+            href="#aloqa"
+            class="inline-flex items-center gap-2 rounded-full bg-board px-4 py-2.5 text-sm font-black text-white shadow-lg shadow-board/20 transition hover:bg-ink focus:outline-none focus:ring-4 focus:ring-saffron/40"
+          >
+            <i data-lucide="phone-call" class="h-4 w-4"></i>
+            <span class="hidden sm:inline">Bog'lanish</span>
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero-grid relative pt-24 sm:pt-28">
+          <div class="mx-auto grid min-h-[calc(100vh-5rem)] max-w-7xl items-center gap-10 px-4 pb-14 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
+            <div class="relative z-10 max-w-3xl">
+              <div class="mb-6 inline-flex items-center gap-3 rounded-full border border-board/20 bg-white/70 px-3 py-2 text-xs font-black uppercase text-board shadow-sm">
+                <span class="h-2 w-2 rounded-full bg-coral"></span>
+                2026-yilgi yangi guruhlar ochildi
+              </div>
+              <h1 class="font-display text-5xl font-black leading-[0.95] text-ink sm:text-6xl lg:text-7xl">
+                Maqsad aniq bo'lsa, dars ham aniq bo'ladi.
+              </h1>
+              <p class="mt-6 max-w-2xl text-lg font-medium leading-8 text-ink/70 sm:text-xl">
+                Ingliz tili, matematika va IT bo'yicha kuchli ustozlar, kichik guruhlar va har hafta
+                o'lchanadigan natija bilan o'qing.
+              </p>
+
+              <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="#aloqa"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-coral px-6 py-4 text-base font-black text-white shadow-xl shadow-coral/20 transition hover:-translate-y-0.5 hover:bg-ink focus:outline-none focus:ring-4 focus:ring-coral/30"
+                >
+                  <i data-lucide="calendar-check" class="h-5 w-5"></i>
+                  Bepul sinov darsiga yozilish
+                </a>
+                <a
+                  href="#kurslar"
+                  class="inline-flex items-center justify-center gap-2 rounded-full border border-ink/15 bg-white px-6 py-4 text-base font-black text-ink transition hover:-translate-y-0.5 hover:border-board hover:text-board focus:outline-none focus:ring-4 focus:ring-board/20"
+                >
+                  <i data-lucide="book-open-check" class="h-5 w-5"></i>
+                  Kurslarni ko'rish
+                </a>
+              </div>
+
+              <div class="mt-10 grid grid-cols-3 gap-3 sm:max-w-xl">
+                <div class="rounded-2xl border border-ink/10 bg-white/80 p-4">
+                  <strong class="block text-2xl font-black sm:text-3xl">8+</strong>
+                  <span class="text-xs font-bold text-ink/60 sm:text-sm">yo'nalish</span>
+                </div>
+                <div class="rounded-2xl border border-ink/10 bg-white/80 p-4">
+                  <strong class="block text-2xl font-black sm:text-3xl">12</strong>
+                  <span class="text-xs font-bold text-ink/60 sm:text-sm">o'quvchi guruhda</span>
+                </div>
+                <div class="rounded-2xl border border-ink/10 bg-white/80 p-4">
+                  <strong class="block text-2xl font-black sm:text-3xl">4.9</strong>
+                  <span class="text-xs font-bold text-ink/60 sm:text-sm">reyting</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
+              <div class="absolute -left-4 top-14 z-20 hidden rounded-3xl bg-saffron px-5 py-4 font-black text-ink shadow-lift sm:block">
+                Har hafta progress testi
+              </div>
+              <div class="relative overflow-hidden rounded-[2rem] bg-board p-3 shadow-chalk">
+                <img
+                  class="h-[440px] w-full rounded-[1.4rem] object-cover sm:h-[560px]"
+                  src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1100&q=80"
+                  alt="Dars jarayonida o'qiyotgan talabalar"
+                />
+                <div class="absolute inset-x-3 bottom-3 rounded-b-[1.4rem] bg-gradient-to-t from-ink/90 via-ink/40 to-transparent p-6 pt-24 text-white">
+                  <div class="grid grid-cols-3 gap-3 text-center">
+                    <div>
+                      <span class="block text-lg font-black">IELTS</span>
+                      <span class="text-xs font-semibold text-white/70">Speaking club</span>
+                    </div>
+                    <div>
+                      <span class="block text-lg font-black">SAT</span>
+                      <span class="text-xs font-semibold text-white/70">Masala tahlili</span>
+                    </div>
+                    <div>
+                      <span class="block text-lg font-black">IT</span>
+                      <span class="text-xs font-semibold text-white/70">Amaliy loyiha</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="absolute -right-2 -top-4 z-20 rounded-3xl bg-white p-4 shadow-lift sm:-right-8">
+                <div class="flex items-center gap-3">
+                  <span class="grid h-11 w-11 place-items-center rounded-full bg-mint text-board">
+                    <i data-lucide="graduation-cap" class="h-6 w-6"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-black">Mentor nazorati</p>
+                    <p class="text-xs font-bold text-ink/60">Uy vazifasi tekshiriladi</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="kurslar" class="bg-white py-16 sm:py-24">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+              <div>
+                <p class="text-sm font-black uppercase text-coral">Kurs yo'nalishlari</p>
+                <h2 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">O'quvchi maqsadiga mos dastur</h2>
+              </div>
+              <p class="max-w-xl text-base font-medium leading-7 text-ink/60">
+                Har bir kursda daraja aniqlanadi, shaxsiy reja tuziladi va ota-onaga progress haqida
+                muntazam xabar beriladi.
+              </p>
+            </div>
+
+            <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              <article class="course-card border-board bg-mint">
+                <i data-lucide="languages" class="h-8 w-8 text-board"></i>
+                <h3>Ingliz tili</h3>
+                <p>Beginnerdan IELTSgacha: grammatika, speaking va listening amaliyoti.</p>
+              </article>
+              <article class="course-card border-saffron bg-[#FFF6D8]">
+                <i data-lucide="calculator" class="h-8 w-8 text-[#9B6500]"></i>
+                <h3>Matematika</h3>
+                <p>Maktab darslari, olimpiada masalalari va imtihonlarga tayyorgarlik.</p>
+              </article>
+              <article class="course-card border-coral bg-[#FFE7E4]">
+                <i data-lucide="code-2" class="h-8 w-8 text-coral"></i>
+                <h3>IT foundation</h3>
+                <p>Kompyuter savodxonligi, web asoslari va kichik amaliy loyihalar.</p>
+              </article>
+              <article class="course-card border-ink bg-[#EEF1FF]">
+                <i data-lucide="clipboard-check" class="h-8 w-8 text-ink"></i>
+                <h3>Imtihon prep</h3>
+                <p>DTM, CEFR va maktab nazoratlari uchun intensiv takrorlash.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="natijalar" class="py-16 sm:py-24">
+          <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[.9fr_1.1fr] lg:px-8">
+            <div>
+              <p class="text-sm font-black uppercase text-board">Natija qanday ko'rinadi</p>
+              <h2 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">Darsdan keyin faqat daftar emas, raqam ham qoladi.</h2>
+              <p class="mt-5 text-base font-medium leading-7 text-ink/70">
+                Har oy diagnostika testi, davomat va uy vazifasi bo'yicha qisqa hisobot beriladi.
+                Shuning uchun o'sishni ko'rish va vaqtida tuzatish oson.
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="result-tile bg-board text-white">
+                <span>01</span>
+                <strong>Daraja testi</strong>
+                <p>O'quvchi qayerdan boshlashi aniq belgilanadi.</p>
+              </div>
+              <div class="result-tile bg-white">
+                <span>02</span>
+                <strong>Haftalik topshiriq</strong>
+                <p>Uy vazifasi va mini-testlar mentor tomonidan ko'riladi.</p>
+              </div>
+              <div class="result-tile bg-white">
+                <span>03</span>
+                <strong>Ota-ona uchun hisobot</strong>
+                <p>Davomat, ball va tavsiyalar qisqa formatda yuboriladi.</p>
+              </div>
+              <div class="result-tile bg-saffron">
+                <span>04</span>
+                <strong>Sinov imtihoni</strong>
+                <p>Real formatdagi test orqali tayyorgarlik tekshiriladi.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="jarayon" class="bg-ink py-16 text-white sm:py-24">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+              <div>
+                <p class="text-sm font-black uppercase text-saffron">O'qish jarayoni</p>
+                <h2 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">Bir oy ichida ritm shakllanadi.</h2>
+              </div>
+              <div class="grid gap-3">
+                <div class="timeline-row">
+                  <b>1-hafta</b>
+                  <span>Daraja aniqlanadi, guruh va o'qituvchi tanlanadi.</span>
+                </div>
+                <div class="timeline-row">
+                  <b>2-hafta</b>
+                  <span>Asosiy mavzular bo'yicha dars, uy vazifasi va speaking practice.</span>
+                </div>
+                <div class="timeline-row">
+                  <b>3-hafta</b>
+                  <span>Mini-test, xatolar tahlili va individual tavsiyalar.</span>
+                </div>
+                <div class="timeline-row">
+                  <b>4-hafta</b>
+                  <span>Oy yakuni, progress hisoboti va keyingi reja.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="aloqa" class="bg-white py-16 sm:py-24">
+          <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_.8fr] lg:px-8">
+            <div class="rounded-[2rem] bg-mint p-6 sm:p-10">
+              <p class="text-sm font-black uppercase text-board">Bepul sinov darsi</p>
+              <h2 class="mt-3 font-display text-4xl font-black leading-tight sm:text-5xl">Farzandingizga mos guruhni topamiz.</h2>
+              <p class="mt-5 max-w-2xl text-base font-medium leading-7 text-ink/70">
+                Telefon raqamingizni qoldiring. Administrator daraja testi va qulay vaqt bo'yicha
+                bog'lanadi.
+              </p>
+              <div class="mt-8 grid gap-4 sm:grid-cols-3">
+                <div class="contact-chip">
+                  <i data-lucide="map-pin" class="h-5 w-5"></i>
+                  <span>Shahar markazi</span>
+                </div>
+                <div class="contact-chip">
+                  <i data-lucide="clock-3" class="h-5 w-5"></i>
+                  <span>09:00 - 20:00</span>
+                </div>
+                <div class="contact-chip">
+                  <i data-lucide="users-round" class="h-5 w-5"></i>
+                  <span>Kichik guruhlar</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="rounded-[2rem] border border-ink/10 bg-paper p-6 shadow-lift sm:p-8">
+              <label class="field-label" for="name">Ism</label>
+              <input class="field-input" id="name" type="text" placeholder="Ismingiz" />
+
+              <label class="field-label mt-5" for="phone">Telefon</label>
+              <input class="field-input" id="phone" type="tel" placeholder="+998 90 123 45 67" />
+
+              <label class="field-label mt-5" for="course">Qiziqayotgan kurs</label>
+              <select class="field-input" id="course">
+                <option>Ingliz tili</option>
+                <option>Matematika</option>
+                <option>IT foundation</option>
+                <option>Imtihon prep</option>
+              </select>
+
+              <button
+                type="submit"
+                class="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-ink px-6 py-4 text-base font-black text-white transition hover:bg-board focus:outline-none focus:ring-4 focus:ring-saffron/40"
+              >
+                <i data-lucide="send" class="h-5 w-5"></i>
+                Ariza yuborish
+              </button>
+              <p class="mt-4 text-center text-xs font-semibold text-ink/50">Javob odatda 15 daqiqa ichida beriladi.</p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-ink/10 bg-paper py-8">
+        <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 text-sm font-bold text-ink/60 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+          <p>© 2026 TopEx LC. Barcha huquqlar himoyalangan.</p>
+          <div class="flex gap-4">
+            <a class="hover:text-board" href="#">Instagram</a>
+            <a class="hover:text-board" href="#">Telegram</a>
+            <a class="hover:text-board" href="#">YouTube</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
